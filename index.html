@@ -1,0 +1,345 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ResumeAI — Upgrade Your Resume with AI</title>
+  <meta name="description" content="Analyze your resume with AI-powered insights. Get instant scores, skill suggestions, and improvement tips to land your dream job." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ============ NAVBAR ============ -->
+  <nav class="navbar" id="navbar">
+    <div class="container nav-container">
+      <a href="#" class="nav-logo">
+        <svg class="logo-icon" width="32" height="32" viewBox="0 0 32 32" fill="none">
+          <rect width="32" height="32" rx="8" fill="url(#logoGrad)"/>
+          <path d="M10 22V10h4l4 6 4-6h4v12h-3v-8l-5 7-5-7v8z" fill="#fff"/>
+          <defs><linearGradient id="logoGrad" x1="0" y1="0" x2="32" y2="32"><stop stop-color="#7c3aed"/><stop offset="1" stop-color="#06b6d4"/></linearGradient></defs>
+        </svg>
+        <span>Resume<strong>AI</strong></span>
+      </a>
+
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#hero" class="nav-link">Home</a></li>
+        <li><a href="#features" class="nav-link">Features</a></li>
+        <li><a href="#how-it-works" class="nav-link">How It Works</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <!-- Dark mode toggle -->
+        <button class="theme-toggle" id="themeToggle" aria-label="Toggle dark mode">
+          <svg class="icon-sun" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/>
+          </svg>
+          <svg class="icon-moon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M21 12.79A9 9 0 1111.21 3a7 7 0 009.79 9.79z"/>
+          </svg>
+        </button>
+
+        <!-- Hamburger -->
+        <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ============ HERO ============ -->
+  <section class="hero" id="hero">
+    <div class="container hero-grid">
+      <div class="hero-content reveal">
+        <span class="badge">⚡ AI-Powered Analysis</span>
+        <h1>Upgrade Your Resume <br/><span class="gradient-text">with AI</span></h1>
+        <p class="hero-desc">Get instant, intelligent feedback on your resume. Our AI analyzes keywords, skills, and formatting to help you stand out and land interviews faster.</p>
+        <div class="hero-btns">
+          <a href="#upload" class="btn btn-primary">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 01-2 2H5a2 2 0 01-2-2v-4"/><polyline points="17 8 12 3 7 8"/><line x1="12" y1="3" x2="12" y2="15"/></svg>
+            Upload Resume
+          </a>
+          <a href="#how-it-works" class="btn btn-outline">Learn More</a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat"><strong>10K+</strong><span>Resumes Analyzed</span></div>
+          <div class="stat"><strong>95%</strong><span>Accuracy Rate</span></div>
+          <div class="stat"><strong>4.9★</strong><span>User Rating</span></div>
+        </div>
+      </div>
+      <div class="hero-visual reveal">
+        <div class="hero-img-wrapper">
+          <img src="assets/hero.png" alt="AI Resume Analysis Illustration" width="520" height="520" />
+          <div class="hero-glow"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ FEATURES ============ -->
+  <section class="features" id="features">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="badge">✨ Features</span>
+        <h2>Everything You Need to <span class="gradient-text">Perfect Your Resume</span></h2>
+        <p>Powerful AI tools that give you an edge in the job market.</p>
+      </div>
+      <div class="features-grid">
+        <div class="feature-card glass reveal">
+          <div class="feature-icon" style="--clr:#7c3aed">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/><polyline points="10 9 9 9 8 9"/></svg>
+          </div>
+          <h3>Smart Scoring</h3>
+          <p>Get an instant resume score based on content quality, formatting, and keyword relevance.</p>
+        </div>
+        <div class="feature-card glass reveal">
+          <div class="feature-icon" style="--clr:#06b6d4">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg>
+          </div>
+          <h3>Skill Analysis</h3>
+          <p>Discover which skills to highlight and which in-demand skills you might be missing.</p>
+        </div>
+        <div class="feature-card glass reveal">
+          <div class="feature-icon" style="--clr:#f59e0b">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+          </div>
+          <h3>Keyword Matching</h3>
+          <p>See how your resume matches job descriptions with actionable keyword suggestions.</p>
+        </div>
+        <div class="feature-card glass reveal">
+          <div class="feature-icon" style="--clr:#ec4899">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20h9"/><path d="M16.5 3.5a2.12 2.12 0 013 3L7 19l-4 1 1-4z"/></svg>
+          </div>
+          <h3>Improvement Tips</h3>
+          <p>Actionable, personalized suggestions to make your resume stand out from the crowd.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ UPLOAD ============ -->
+  <section class="upload-section" id="upload">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="badge">📄 Analyze</span>
+        <h2>Upload Your Resume</h2>
+        <p>Drag and drop your PDF or DOC file and let our AI do the magic.</p>
+      </div>
+
+      <div class="upload-area glass reveal" id="uploadArea">
+        <div class="upload-content" id="uploadContent">
+          <div class="upload-icon">
+            <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 01-2 2H5a2 2 0 01-2-2v-4"/><polyline points="17 8 12 3 7 8"/><line x1="12" y1="3" x2="12" y2="15"/></svg>
+          </div>
+          <h3>Drag & Drop your resume here</h3>
+          <p>or click to browse — PDF, DOC, DOCX accepted</p>
+          <input type="file" id="fileInput" accept=".pdf,.doc,.docx" hidden />
+          <button class="btn btn-primary btn-sm" id="browseBtn">Browse Files</button>
+        </div>
+
+        <!-- File info (shown after upload) -->
+        <div class="file-info hidden" id="fileInfo">
+          <div class="file-icon">📄</div>
+          <div class="file-details">
+            <span class="file-name" id="fileName">resume.pdf</span>
+            <span class="file-size" id="fileSize">1.2 MB</span>
+          </div>
+          <button class="file-remove" id="fileRemove" aria-label="Remove file">✕</button>
+        </div>
+
+        <!-- Loading state -->
+        <div class="upload-loading hidden" id="uploadLoading">
+          <div class="spinner"></div>
+          <p>Analyzing your resume with AI…</p>
+        </div>
+      </div>
+
+      <div class="upload-actions reveal">
+        <button class="btn btn-primary btn-lg" id="analyzeBtn" disabled>
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg>
+          Analyze Resume
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ RESULTS ============ -->
+  <section class="results-section hidden" id="results">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="badge">📊 Results</span>
+        <h2>Your Resume <span class="gradient-text">Analysis</span></h2>
+      </div>
+
+      <div class="results-grid">
+        <!-- Score card -->
+        <div class="result-card glass score-card reveal">
+          <h3>Resume Score</h3>
+          <div class="score-ring">
+            <svg viewBox="0 0 120 120" class="score-svg">
+              <circle class="score-bg" cx="60" cy="60" r="52" />
+              <circle class="score-fill" cx="60" cy="60" r="52" id="scoreCircle" />
+            </svg>
+            <div class="score-value">
+              <span class="score-num" id="scoreNum">0</span>
+              <span class="score-label">/100</span>
+            </div>
+          </div>
+          <p class="score-msg" id="scoreMsg">Calculating…</p>
+        </div>
+
+        <!-- Keyword match -->
+        <div class="result-card glass keyword-card reveal">
+          <h3>Keyword Match</h3>
+          <div class="keyword-bar-wrap">
+            <div class="keyword-bar">
+              <div class="keyword-fill" id="keywordFill"></div>
+            </div>
+            <span class="keyword-pct" id="keywordPct">0%</span>
+          </div>
+          <h4>Missing Keywords</h4>
+          <div class="keyword-chips" id="keywordChips"></div>
+        </div>
+
+        <!-- Skills -->
+        <div class="result-card glass reveal">
+          <h3>Skill Suggestions</h3>
+          <ul class="result-list" id="skillList"></ul>
+        </div>
+
+        <!-- Tips -->
+        <div class="result-card glass reveal">
+          <h3>Improvement Tips</h3>
+          <ul class="result-list tips-list" id="tipsList"></ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ HOW IT WORKS ============ -->
+  <section class="how-section" id="how-it-works">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="badge">🔍 Process</span>
+        <h2>How It <span class="gradient-text">Works</span></h2>
+        <p>Our AI uses advanced techniques to give you the best resume feedback.</p>
+      </div>
+
+      <div class="steps-grid">
+        <div class="step-card glass reveal">
+          <div class="step-num">01</div>
+          <div class="step-icon">
+            <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg>
+          </div>
+          <h3>Text Analysis</h3>
+          <p>Our AI reads your resume, extracts key sections (experience, education, skills), and evaluates content quality and structure.</p>
+        </div>
+
+        <div class="step-card glass reveal">
+          <div class="step-num">02</div>
+          <div class="step-icon">
+            <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/><line x1="8" y1="11" x2="14" y2="11"/></svg>
+          </div>
+          <h3>Keyword Matching</h3>
+          <p>We compare your resume against industry-standard keywords and trending job descriptions to find gaps and opportunities.</p>
+        </div>
+
+        <div class="step-card glass reveal">
+          <div class="step-num">03</div>
+          <div class="step-icon">
+            <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2a10 10 0 00-6.88 17.23l.72.71A9.94 9.94 0 0012 22a9.94 9.94 0 006.16-2.06l.72-.71A10 10 0 0012 2z"/><path d="M12 12m-3 0a3 3 0 106 0 3 3 0 10-6 0"/><path d="M12 2v4"/><path d="M12 18v4"/><path d="M4.93 4.93l2.83 2.83"/><path d="M16.24 16.24l2.83 2.83"/></svg>
+          </div>
+          <h3>Basic NLP</h3>
+          <p>Natural Language Processing evaluates tone, clarity, and impact of your bullet points — suggesting stronger action verbs and phrasing.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ CONTACT ============ -->
+  <section class="contact-section" id="contact">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="badge">💬 Contact</span>
+        <h2>Get In <span class="gradient-text">Touch</span></h2>
+        <p>Have feedback or questions? We'd love to hear from you.</p>
+      </div>
+
+      <form class="contact-form glass reveal" id="contactForm">
+        <div class="form-row">
+          <div class="form-group">
+            <label for="contactName">Name</label>
+            <input type="text" id="contactName" placeholder="Your name" required />
+          </div>
+          <div class="form-group">
+            <label for="contactEmail">Email</label>
+            <input type="email" id="contactEmail" placeholder="you@example.com" required />
+          </div>
+        </div>
+        <div class="form-group">
+          <label for="contactMsg">Message</label>
+          <textarea id="contactMsg" rows="5" placeholder="Your message…" required></textarea>
+        </div>
+        <button type="submit" class="btn btn-primary">Send Message</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a href="#" class="nav-logo">
+          <svg class="logo-icon" width="28" height="28" viewBox="0 0 32 32" fill="none">
+            <rect width="32" height="32" rx="8" fill="url(#logoGrad2)"/>
+            <path d="M10 22V10h4l4 6 4-6h4v12h-3v-8l-5 7-5-7v8z" fill="#fff"/>
+            <defs><linearGradient id="logoGrad2" x1="0" y1="0" x2="32" y2="32"><stop stop-color="#7c3aed"/><stop offset="1" stop-color="#06b6d4"/></linearGradient></defs>
+          </svg>
+          <span>Resume<strong>AI</strong></span>
+        </a>
+        <p>AI-powered resume analysis to help you land your dream job.</p>
+      </div>
+
+      <div class="footer-links">
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="#hero">Home</a></li>
+          <li><a href="#features">Features</a></li>
+          <li><a href="#how-it-works">How It Works</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-social">
+        <h4>Follow Us</h4>
+        <div class="social-icons">
+          <a href="#" aria-label="Twitter" class="social-link">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+          </a>
+          <a href="#" aria-label="LinkedIn" class="social-link">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+          </a>
+          <a href="#" aria-label="GitHub" class="social-link">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg>
+          </a>
+          <a href="#" aria-label="Instagram" class="social-link">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/></svg>
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer-bottom container">
+      <p>&copy; 2026 ResumeAI. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <!-- Toast container -->
+  <div class="toast-container" id="toastContainer"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
